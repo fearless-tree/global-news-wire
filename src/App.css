@@ -1,3 +1,8 @@
-main {
-  padding-top: 2rem;
+body {
+  font-size: 0.9rem;
+}
+
+.card-img-top {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
